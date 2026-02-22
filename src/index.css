@@ -1,0 +1,26 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #app {
+    height: 100%;
+  }
+
+  body {
+    font-family: 'Manrope', sans-serif;
+    background: #eef2f7;
+    color: #0f172a;
+  }
+}
+
+@layer components {
+  .surface-soft {
+    @apply rounded-2xl border border-slate-300 bg-white;
+  }
+}
+
